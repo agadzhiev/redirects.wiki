@@ -46,7 +46,7 @@ installed | ulink | ЦС на сайт + невалидный deeplink
 
 installed | ulink | ЦС в стор + валидный deeplink
 
-[ссылка для клика](https://4.redirect.crowdtest.metrika.yandex.com/maps.yandex.ru/?pt=30.335429,59.944869&z=18&appmetrica_tracking_id= 1109366001511763637)
+[ссылка для клика](https://4.redirect.crowdtest.metrika.yandex.com/maps.yandex.ru/?pt=30.335429,59.944869&z=18&appmetrica_tracking_id=1109366001511763637)
 
 
 
